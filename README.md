@@ -6,6 +6,8 @@ COIN boosts existing UCIS models (e.g., SSA [50]) by recovering error-free insta
 > 📄 **Paper**: [COIN: Confidence Score-Guided Distillation for Annotation-Free Cell Segmentation](https://arxiv.org/pdf/2503.11439)  
 > 🔗 **Project Page**: [https://shjo-april.github.io/COIN](https://shjo-april.github.io/COIN)
 
+![COIN in five scenes: the absence of error-free instances, pixel-level cell propagation, instance-level confidence scoring, recursive self-distillation, and results](./assets/hero.gif)
+
 ![Overview](./assets/Overview.png)
 
 ## 📰 News
@@ -243,6 +245,19 @@ submissions/
 > 🔎 **Summary**:  
 > COIN more than doubles the AJI score of the baseline and significantly improves all key metrics—**without using any annotations**.
 
+
+## 🎬 Reproduce the Hero GIF
+
+The GIF at the top is composed from panels of the paper figures (Fig. 1, 2 and 5 of the ICCV paper, Fig. 18 of the supplement) and the numbers of the paper. It needs no GPU and no model.
+
+```bash
+# writes assets/hero.gif (Pillow 8.2 or later and NumPy)
+python3 hero_gif/build_gif.py
+```
+
+- Scenes 1 to 4 follow one MoNuSeg training image (`TCGA-18-5592-01Z-00-DX1`) through the three steps. `hero_gif/curves.csv` holds the IoU of each of its ground-truth cells with the best-matching prediction (Fig. 1 of the paper). Scene 5 shows crops of two MoNuSeg test images. The IoU values next to the six scored instances of scene 3 are the confidence scores computed for that image; every other number is taken from the paper.
+- All images in `hero_gif/` are derived from MoNuSeg (CC BY-NC-SA 4.0). See [LICENSES.md](./LICENSES.md).
+- The committed GIF was rendered on Windows with Segoe UI. On other systems the script falls back to the DejaVu Sans bundled with matplotlib.
 
 ## 🙋‍♀️ Contact
 
