@@ -263,4 +263,4 @@ python3 hero_gif/build_gif.py
 
 For questions or feedback, feel free to reach out via [GitHub Issues](https://github.com/shjo-april/COIN/issues) or email:
 
-- shjo.april [at] gmail.com
+- sanghyun.jo [at] snu.ac.kr
